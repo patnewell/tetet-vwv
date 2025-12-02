@@ -40,10 +40,10 @@ local vwv_mig17f = {
     H_max = 18000, -- m  (Maximum Operational Ceiling)
     average_fuel_consumption = 0.150,
     CAS_min = 70, -- Minimum CAS speed (m/s) (for AI)
-    V_opt = 180, -- Cruise speed (m/s) (for AI)
-    V_take_off = 81, -- Take off speed in m/s (for AI)
-    V_land = 81, -- Land speed in m/s (for AI)
-    has_afteburner = false,
+    V_opt = 170, -- Cruise speed (m/s) (for AI)
+    V_take_off = 76, -- Take off speed in m/s (for AI)
+    V_land = 76, -- Land speed in m/s (for AI)
+    has_afteburner = true,
     has_speedbrake = true,
     radar_can_see_ground = true,
 
@@ -66,15 +66,15 @@ local vwv_mig17f = {
     bank_angle_max = 75, -- Max bank angle (for AI)
     Ny_min = -3, -- Min G (for AI)
     Ny_max = 8, -- Max G (for AI)
-    V_max_sea_level = 340, -- Max speed at sea level in m/s (for AI)
-    V_max_h = 340, -- Max speed at max altitude in m/s (for AI)
+    V_max_sea_level = 308, -- Max speed at sea level in m/s (for AI)
+    V_max_h = 315, -- Max speed at max altitude in m/s (for AI)
     wing_area = 22.6, -- wing area in m2
-    thrust_sum_max = 16240, -- thrust in kgf (64.3 kN)
-    thrust_sum_ab = 24400, -- thrust in kgf (95.1 kN)
-    Vy_max = 275, -- Max climb speed in m/s (for AI)
+    thrust_sum_max = 2540, -- thrust in kgf (24.9 kN)
+    thrust_sum_ab = 3200, -- thrust in kgf (31.4 kN)
+    Vy_max = 65, -- Max climb speed in m/s (for AI)
     flaps_maneuver = 0.5,
-    Mach_max = 1.15, -- Max speed in Mach (for AI)
-    range = 2540, -- Max range in km (for AI)
+    Mach_max = 0.93, -- Max speed in Mach (for AI)
+    range = 2080, -- Max range in km (for AI)
     RCS = 2, -- Radar Cross Section m2
     Ny_max_e = 9, -- Max G (for AI)
     detection_range_max = 250,
@@ -511,21 +511,21 @@ local vwv_mig17f = {
             -- add 2000 to Pmax and Pfor
 			table_data = 
 			{		--   M			Pmax		 Pfor	
-				{ 0.0	,	28000	,	28000	},
-				{ 0.1	,	28000	,	28000	},
-				{ 0.2	,	26430	,	26430	},
-				{ 0.3	,	25040	,	25040	},
-				{ 0.4	,	24090	,	24090	},
-				{ 0.5	,	23490	,	23490	},
-				{ 0.6	,	23310	,	23310	},
-				{ 0.7	,	23400	,	23400   },
-				{ 0.8	,	24090	,	24090	},
-				{ 0.86  ,	24780	,	24780	},
-				{ 0.9	,	25300	,	25300	},
-				{ 0.94  ,	25650	,	25650	},
-				{ 1	    ,	26260	,	26260	},
-				{ 1.04  ,	26600	,	26600	},
-				{ 1.1	,	27640	,	27640	},
+				{ 0.0	,	26600	,	33250	},
+				{ 0.1	,	26600	,	33250	},
+				{ 0.2	,	25110	,	31390	},
+				{ 0.3	,	23790	,	29735	},
+				{ 0.4	,	22885	,	28606	},
+				{ 0.5	,	22315	,	27895	},
+				{ 0.6	,	22145	,	27681	},
+				{ 0.7	,	22230	,	27788	},
+				{ 0.8	,	22885	,	28606	},
+				{ 0.86  ,	23540	,	29425	},
+				{ 0.9	,	24035	,	30044	},
+				{ 0.94  ,	24370	,	30463	},
+				{ 1	    ,	24950	,	31188	},
+				{ 1.04  ,	25270	,	31588	},
+				{ 1.1	,	26260	,	32825	},
 
 			}, -- end of table_data
 			-- M - Mach number
